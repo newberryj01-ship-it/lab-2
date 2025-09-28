@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Favorites</title>
+</head>
+<body>
+  <h1>My Favorites</h1>
+  <ul>
+    <li>Movies
+      <ol>
+        <li><a href="https://en.wikipedia.org/wiki/The_Godfather" target="_blank">The Godfather</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/A_Bronx_Tale" target="_blank">The Bronx Tale</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/The_Hangover" target="_blank">The Hangover</a></li>
+      </ol>
+    </li>
+    <li>Books
+      <ol>
+        <li>The Lightning Thief</li>
+        <li>The Sea of Monsters</li>
+        <li>The Titan's Curse</li>
+      </ol>
+    </li>
+    <li>Music
+      <ol>
+        <li>Led Zeppelin</li>
+        <li>Van Halen</li>
+        <li>Black Sabbath</li>
+      </ol>
+    </li>
+  </ul>
+</body>
+</html>
